@@ -1,0 +1,602 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: rgb(241, 225, 206);
+  color: #333;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  height: 100px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: antiquewhite;
+  box-shadow: 0px 0px 10px rgb(18, 15, 15);
+  color: darkred;
+  z-index: 999;
+}
+
+header h1 {
+  color: orange;
+  margin-right: 20px;
+}
+
+header h1 span {
+  color: rgb(120, 8, 8);
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: rgb(129, 26, 26);
+  font-size: 20px;
+  position: relative;
+  transition: 300ms ease;
+}
+
+.nav a:hover {
+  color: rgb(232, 151, 3);
+}
+
+.nav a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background-color: rgb(92, 15, 15);
+  left: 0;
+  bottom: -6px;
+  transition: 300ms ease;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* -------------------- Dropdown -------------------- */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  min-width: 160px;
+  z-index: 1100;
+  flex-direction: column;
+  transition: opacity 0.3s ease;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.dropdown-content a {
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  display: block;
+  white-space: nowrap;
+}
+
+.dropdown-content a:hover {
+  background-color: #f2f2f2;
+}
+
+.dropdown:hover .dropdown-content {
+  display: flex;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* -------------------- Search Bar -------------------- */
+.search-bar {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  overflow: hidden;
+  gap: 10px;
+}
+
+.search-bar input {
+  border: none;
+  padding: 8px 10px;
+  outline: none;
+}
+
+.search-button {
+  background-color: #e67e22;
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.search-button i {
+  pointer-events: none;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: darkred;
+  margin-top: 150px;
+}
+
+.section-title span {
+  color:orange;
+}
+
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 100px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  align-items: center;
+  gap: 30px;
+}
+
+.about-content img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.text h2 {
+  color: #a04d2e;
+  margin-top: 0;
+}
+
+.text ul {
+  padding-left: 20px;
+}
+
+/*animation*/
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.about-content {
+  animation: fadeIn 4s ease forwards;
+}
+
+.team-members {
+  animation: fadeIn 3.5s ease forwards;
+}
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.text {
+  animation: slideInLeft 3s ease forwards;
+}
+
+
+@keyframes colorPulse {
+  0%, 100% {
+    color: #a04d2e;
+  }
+  50% {
+    color: #6b2e1f;
+  }
+}
+
+.text h2, .member h3 {
+  animation: colorPulse 5s ease infinite;
+}
+/*end animation*/
+
+
+/*another section*/
+/* Team Section H2 Styling */
+#team h2 {
+  font-size: 3rem;          
+  text-align: center;       
+  color:orange;             
+  margin-bottom: 50px;      
+  position: relative;      
+  font-family: 'Arial', sans-serif;
+  text-transform: uppercase; 
+  letter-spacing: 2px;       
+}
+#team h2 span{
+  color: #6b2e1f;
+}
+/* Add a decorative underline */
+#team h2::after {
+  content: "";
+  display: block;
+  width: 60px;               
+  height: 4px;             
+  background-color: #ff6347;
+  margin: 10px auto 0;       
+  border-radius: 2px;
+}
+
+.team-members {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.member {
+  max-width: 250px;
+  text-align: center;
+}
+
+.member img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #a04d2e;
+}
+
+.member h3 {
+  margin: 10px 0 5px;
+  color: #6b2e1f;
+}
+
+
+/*end section*/
+
+/*animation*/
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.team-members .member {
+  opacity: 0;
+  animation: fadeSlideUp 0.6s ease forwards;
+}
+
+/*  animation delay for each member */
+.team-members .member:nth-child(1) {
+  animation-delay: 0.9s;
+}
+
+.team-members .member:nth-child(2) {
+  animation-delay: 0.9s;
+}
+
+.team-members .member:nth-child(3) {
+  animation-delay: 0.9s;
+}
+
+
+/*end animation*/
+
+
+
+
+
+/* === Responsive Design === */
+@media screen and (max-width: 1024px) {
+  .about-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-content img {
+    max-width: 100%;
+  }
+
+  .text {
+    padding: 10px;
+  }
+
+  .team-members {
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    padding: 20px 10px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  header a.back-link {
+    top: 15px;
+    left: 10px;
+    padding: 4px 8px;
+    font-size: 0.9rem;
+  }
+
+  .about-content {
+    padding: 20px 10px;
+  }
+
+  .text h2 {
+    font-size: 1.3rem;
+  }
+
+  .member img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .member h3 {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .about-content {
+    padding: 15px 5px;
+  }
+
+  .text {
+    font-size: 0.95rem;
+  }
+
+  .text ul {
+    padding-left: 15px;
+  }
+
+  .member img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .member h3 {
+    font-size: 0.95rem;
+  }
+
+}
+
+/* FOOTER */
+/* ==== DALVAT DIARIES FOOTER - BLUR REVEAL EFFECT ==== */
+
+footer {
+  background: rgba(36, 15, 15, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  color: rgba(255, 255, 255, 0.7);
+  border-radius: 130PX 0;
+  font-family: "Poppins", sans-serif;
+  padding: 60px 80px 30px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.8s ease;
+}
+
+/* hover or touch, remove blur & brighten */
+footer:hover {
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  background-color: #333;
+  color: #fff;
+}
+
+/* Animated background glow */
+footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(249, 178, 8, 0.25), transparent 70%),
+              radial-gradient(circle at bottom right, rgba(255, 123, 0, 0.25), transparent 70%);
+  z-index: 0;
+  animation: footerGlow 6s ease-in-out infinite alternate;
+  transition: opacity 0.6s ease;
+}
+
+footer:hover::before {
+  opacity: 0.6;
+}
+
+@keyframes footerGlow {
+  from {opacity: 0.3; transform: scale(1);}
+  to {opacity: 0.5; transform: scale(1.05);}
+}
+
+/* Layout: left and right */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  position: relative;
+  z-index: 1;
+  transition: 0.5s ease;
+}
+
+/* Left side: logo & description */
+.footer-left {
+  flex: 1 1 350px;
+}
+
+.footer-logo {
+  width: 140px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: 0.4s ease;
+}
+
+.footer-logo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(249, 178, 8, 0.5);
+}
+
+.footer-left p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: inherit;
+  color:white;
+}
+
+/* Right side (3 inner columns) */
+.footer-right {
+  flex: 2 1 600px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Each sub column */
+.footer-subcol {
+  flex: 1 1 200px;
+  transition: 0.3s ease;
+}
+
+.footer-subcol:hover {
+  transform: translateY(-4px);
+}
+
+footer h3, footer h4 {
+  color: #f9b208;
+  margin-bottom: 12px;
+  font-size: 18px;
+  text-shadow: 0 0 4px rgba(249, 178, 8, 0.3);
+}
+
+/* Links */
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer ul li {
+  margin-bottom: 8px;
+}
+
+footer ul li a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+footer ul li a:hover {
+  color: #f9b208;
+}
+
+/* Newsletter form */
+footer form {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 30px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+footer form:hover {
+  box-shadow: 0 0 15px rgba(249, 178, 8, 0.4);
+}
+
+footer form input {
+  border: none;
+  background: transparent;
+  padding: 12px;
+  color: #fff;
+  flex: 1;
+  font-size: 14px;
+  outline: none;
+}
+
+footer form button {
+  background: #f9b208;
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+  color: #222;
+  transition: 0.3s ease;
+}
+
+footer form button:hover {
+  background: #fff;
+  transform: scale(1.1);
+}
+
+/* Social icons */
+.social-icons {
+  margin-top: 20px;
+}
+
+.social-icons i {
+  font-size: 22px;
+  margin-right: 15px;
+  color: rgba(255,255,255,0.7);
+  cursor: pointer;
+  transition: color 0.3s, transform 0.3s, filter 0.3s;
+}
+
+.social-icons i:hover {
+  color: #f9b208;
+  transform: scale(1.15);
+}
+
+/* Footer bottom bar */
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 18px;
+  color: orange;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-right {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-left p {
+    margin: 0 auto;
+  }
+}

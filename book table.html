@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book a Table | DalVat Diaries </title>
+  <link rel="stylesheet" href="./booked.css" />
+  <link href="/your-path-to-fontawesome/css/sharp-duotone-thin.css" rel="stylesheet" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+</head>
+<body>
+
+  <header>
+    <h1>Book <span>aTable</span></h1><br>
+    <div class="nav">
+<a href="./home.html">Home</a>
+<a href="./about.html">About</a>
+<div class="dropdown">
+    <a href="./menu.html">Menu <i class="fas fa-caret-down"></i></a>
+    <div class="dropdown-content">
+      <a href="menu.html">Thakali Khana Set</a>
+      <a href="menu.html">Snack & Starters</a>
+      <a href="menu.html">Drinks</a>
+      <a href="menu.html">Sides & Pickles</a>
+      <a href="./menu.html">Desert</a>
+      
+
+    </div>
+  </div>
+<a href="./service.html">Services</a>
+<a href="./contact.html">Contact</a>
+<a href="./book table.html">Book Table</a>
+</div>
+ <div class="search-bar">
+    <input type="text" placeholder="Search items...">
+    <button class="search-button">
+      <i class="fas fa-search"></i>
+    </button>
+  </div>
+</div>
+  </header>
+  <section class="booking-form-section">
+    <p>Reserve your spot and enjoy authentic Thakali cuisine</p>
+    <form class="booking-form">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone" required />
+
+      <label for="date">Date</label>
+      <input type="date" id="date" name="date" required />
+
+      <label for="time">Time</label>
+      <input type="time" id="time" name="time" required />
+
+      <label for="people">Number of People</label>
+      <input type="number" id="people" name="people" min="1" required />
+
+      <button type="submit">Reserve Table</button>
+    </form>
+  </section>
+
+ <script src="./book.js"></script>
+<footer>
+  <div class="footer-container">
+    <!-- LEFT SIDE -->
+    <div class="footer-left">
+      <img src="./img/logo.avif" class="footer-logo" alt="DalVat Diaries Logo">
+      <p>
+        Tradition served on every plate. Memories made around every table.  
+        Welcome home to DalVat Diaries.
+      </p>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="footer-right">
+      <!-- LOCATION -->
+      <div class="footer-subcol">
+        <h3>Location</h3>
+        <p>Jhamsikhel Road</p>
+        <p>Lalitpur (Patan)</p>
+        <p>Bagmati Province, Nepal</p>
+        <p class="email">dahvatdiaries@gmail.com</p>
+        <h4>+977-9808099762</h4>
+      </div>
+
+      <!-- LINKS -->
+      <div class="footer-subcol">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./about.html">About Us</a></li>
+          <li><a href="./menu.html">Menu</a></li>
+          <li><a href="./service.html">Services</a></li>
+          <li><a href="./contact.html">Contact Us</a></li>
+          <li><a href="./book table.html">Book Table</a></li>
+        </ul>
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div class="footer-subcol">
+        <h3>Newsletter</h3>
+        <form>
+          <i class="fa-regular fa-envelope" style="padding-left:10px;"></i>
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+
+        <div class="social-icons">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-square-whatsapp"></i>
+          <i class="fa-brands fa-square-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 DalVat Diaries | All Rights Reserved.
+  </div>
+</footer>
+
+</body>
+ 
+</html>
