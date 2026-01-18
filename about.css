@@ -18,10 +18,19 @@ header {
   color: darkred;
   z-index: 999;
 }
+header img {
+  height: 110px;
+  width: 110px;
+  object-fit: cover; /* optional but recommended */
+  margin-right:0px;
+
+}
 
 header h1 {
-  color: orange;
-  margin-right: 20px;
+ color: orange;
+  font-size: 25px;
+margin-right:250px;
+   padding-right:50px; 
 }
 
 header h1 span {

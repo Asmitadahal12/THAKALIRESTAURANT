@@ -77,3 +77,33 @@ window.addEventListener('load', () => {
     box.style.opacity = '1';
   });
 });
+
+// SLIDER
+ 
+let slideIndex = 0;
+const slides = document.querySelectorAll('.slides .slide');
+const dots = document.querySelectorAll('.dots .dot');
+
+function showSlide(index) {
+    if (index >= slides.length) slideIndex = 0;
+    if (index < 0) slideIndex = slides.length - 1;
+    else slideIndex = index;
+
+    const offset = -slideIndex * 100;
+    document.querySelector('.slides').style.transform = `translateX(${offset}%)`;
+
+    dots.forEach(dot => dot.classList.remove('active'));
+    dots[slideIndex].classList.add('active');
+}
+
+// Next / Prev
+function nextSlide() { showSlide(slideIndex + 1); }
+function prevSlide() { showSlide(slideIndex - 1); }
+function currentSlide(n) { showSlide(n); }
+
+// Auto slide every 6 seconds
+setInterval(() => { nextSlide(); }, 9000);
+
+showSlide(slideIndex);
+
+

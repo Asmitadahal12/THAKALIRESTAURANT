@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials Slider</title>
+    <link rel="stylesheet" href="abo.css">
+</head>
+<body>
+
+<section class="testimonials"> 
+     <h2>TESTIMONIALS</h2>
+    <div class="underline"></div>
+
+    <div class="slider-container">
+
+        <span class="arrow left" onclick="prevSlide()">&#10094;</span>
+
+        <div class="slides">
+
+            <!-- Slide 1 -->
+             <div class="slide">
+                <img src="./img/back.jpg" alt="">
+                <h3>Emily Harris</h3>
+                <p>"Excellent quality! Fresh beans and quick delivery. Highly recommend."</p>
+            </div> 
+
+            <!-- Slide 2 -->
+            <div class="slide">
+                <img src="./img/background img.jpg" alt="">
+                <h3>Anthony Thompson</h3>
+                <p>"Best decaf I've tried! Smooth and flavorful. Arrived promptly."</p>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide">
+                <img src="./img/dhido.jpg" alt="">
+                <h3>Sarah Johnson</h3>
+                <p>"Loved the French roast. Perfectly balanced and rich. Will order again!"</p>
+            </div> 
+                <div class="slide">
+                <img src="./img/background img.jpg" alt="">
+                <h3>Anthony Thompson</h3>
+                <p>"Best decaf I've tried! Smooth and flavorful. Arrived promptly."</p>
+            </div>
+        </div>
+          <div class="slide">
+                <img src="./img/background img.jpg" alt="">
+                <h3>Anthony Thompson</h3>
+                <p>"Best decaf I've tried! Smooth and flavorful. Arrived promptly."</p>
+            </div>
+        <span class="arrow right" onclick="nextSlide()">&#10095;</span>
+
+    </div> 
+
+    <div class="dots">
+        <span class="dot" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+    </div> 
+
+<!-- </section> -->
+
+<div class="carousel">
+                    <div class="slides">
+                    <div class="slide" style="background-image: url('../amee.jpeg')"></div>
+                    <div class="slide" style="background-image: url('./img/back1.jpg')"></div>
+                    <div class="slide" style="background-image: url('./img/burfi.jpeg')"></div>
+                </div>
+                <div class="controls">
+                    <div class="dots">
+                        <div class="dot active"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+
+
+<script src="abo.js"></script>
+</body>
+</html>
+
+

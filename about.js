@@ -12,3 +12,33 @@ if (hour < 12) {
 }
 
 greeting.textContent = message;
+  
+
+let index = 0;
+
+function showSlide(n) {
+    let slides = document.querySelectorAll(".slide");
+    let dots = document.querySelectorAll(".dot");
+
+    index = (n + slides.length) % slides.length;
+
+    slides.forEach(s => s.style.display = "none");
+    dots.forEach(d => d.style.opacity = "0.4");
+
+    slides[index].style.display = "block";
+    dots[index].style.opacity = "1";
+}
+
+function nextSlide() {
+    showSlide(index + 1);
+}
+
+function prevSlide() {
+    showSlide(index - 1);
+}
+
+function currentSlide(n) {
+    showSlide(n);
+}
+
+showSlide(index);
